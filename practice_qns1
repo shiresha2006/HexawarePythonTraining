@@ -1,0 +1,371 @@
+# QUESTION 01: Employee Details
+
+print("\nQUESTION 01: Employee Details")
+
+eid = 101
+name = "Ravi"
+age = 25
+salary = 45000.50
+is_active = True
+
+print("Employee ID:", eid)
+print("Name:", name)
+print("Age:", age)
+print("Salary:", salary)
+print("Active:", is_active)
+
+
+# QUESTION 02: Addition of Two Numbers
+
+print("\nQUESTION 02: Addition of Two Numbers")
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Sum:", a + b)
+
+
+# QUESTION 03: String Operations
+
+print("\nQUESTION 03: String Operations")
+
+name = input("Enter student name: ")
+
+print("Uppercase:", name.upper())
+print("Lowercase:", name.lower())
+print("Length:", len(name))
+
+
+# QUESTION 04: List of Fruits
+
+print("\nQUESTION 04: List of Fruits")
+
+fruits = ["Apple", "Mango", "Banana", "Grapes", "Orange"]
+
+print("All fruits:", fruits)
+print("First fruit:", fruits[0])
+print("Last fruit:", fruits[-1])
+
+
+# QUESTION 05: Tuple Operations
+
+print("\nQUESTION 05: Tuple Operations")
+
+numbers = (10, 30, 50, 20, 40)
+
+print("Length:", len(numbers))
+print("Minimum:", min(numbers))
+print("Maximum:", max(numbers))
+
+
+# QUESTION 06: Arithmetic Operators
+
+print("\nQUESTION 06: Arithmetic Operators")
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+
+if b != 0:
+    print("Division:", a / b)
+    print("Modulus:", a % b)
+else:
+    print("Cannot divide by zero")
+
+
+# QUESTION 07: Area and Perimeter of a Rectangle
+
+print("\nQUESTION 07: Area and Perimeter of a Rectangle")
+
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
+
+area = length * width
+perimeter = 2 * (length + width)
+
+print("Area:", area)
+print("Perimeter:", perimeter)
+
+
+# QUESTION 08: Shopping Bill Calculation
+
+print("\nQUESTION 08: Shopping Bill Calculation")
+
+product = input("Enter product name: ")
+price = float(input("Enter product price: "))
+quantity = int(input("Enter quantity: "))
+
+total = price * quantity
+
+print("Product:", product)
+print("Total bill:", total)
+
+
+# QUESTION 09: Membership Operators
+
+print("\nQUESTION 09: Membership Operators")
+
+fruits = ["Apple", "Mango", "Banana", "Orange"]
+
+fruit = input("Enter fruit name: ")
+
+if fruit in fruits:
+    print("Fruit is available")
+else:
+    print("Fruit is not available")
+
+
+# QUESTION 10: Bitwise Operators
+
+print("\nQUESTION 10: Bitwise Operators")
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("AND:", a & b)
+print("OR:", a | b)
+print("XOR:", a ^ b)
+print("Left Shift:", a << 1)
+print("Right Shift:", a >> 1)
+
+
+# QUESTION 11: Positive, Negative or Zero
+
+print("\nQUESTION 11: Positive, Negative or Zero")
+
+number = int(input("Enter a number: "))
+
+if number > 0:
+    print("Positive number")
+elif number < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+
+# QUESTION 12: Even or Odd
+
+print("\nQUESTION 12: Even or Odd")
+
+number = int(input("Enter a number: "))
+
+if number % 2 == 0:
+    print("Even number")
+else:
+    print("Odd number")
+
+
+# QUESTION 13: Largest of Three Numbers
+
+print("\nQUESTION 13: Largest of Three Numbers")
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Largest:", a)
+elif b >= a and b >= c:
+    print("Largest:", b)
+else:
+    print("Largest:", c)
+
+
+# QUESTION 14: Voting Eligibility
+
+print("\nQUESTION 14: Voting Eligibility")
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("Eligible to vote based on age")
+else:
+    print("Not eligible to vote based on age")
+
+
+# QUESTION 15: Student Grade Calculation
+
+print("\nQUESTION 15: Student Grade Calculation")
+
+marks = int(input("Enter student marks: "))
+
+if marks < 0 or marks > 100:
+    print("Invalid marks")
+elif marks >= 90:
+    print("Grade A")
+elif marks >= 75:
+    print("Grade B")
+elif marks >= 60:
+    print("Grade C")
+elif marks >= 40:
+    print("Grade D")
+else:
+    print("Fail")
+
+
+# QUESTION 16: Login Validation Using Nested If
+
+print("\nQUESTION 16: Login Validation Using Nested If")
+
+username = input("Enter username: ")
+password = input("Enter password: ")
+
+if username == "admin":
+    if password == "admin123":
+        print("Login successful")
+    else:
+        print("Incorrect password")
+else:
+    print("Invalid username")
+
+
+# QUESTION 17: Calculator Using Match-Case
+
+print("\nQUESTION 17: Calculator Using Match-Case")
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("1. Addition")
+print("2. Subtraction")
+print("3. Multiplication")
+print("4. Division")
+
+choice = int(input("Enter your choice: "))
+
+match choice:
+    case 1:
+        print("Result:", a + b)
+    case 2:
+        print("Result:", a - b)
+    case 3:
+        print("Result:", a * b)
+    case 4:
+        if b != 0:
+            print("Result:", a / b)
+        else:
+            print("Cannot divide by zero")
+    case _:
+        print("Invalid choice")
+
+
+# QUESTION 18: Print Numbers from 1 to 100 Using For Loop
+
+print("\nQUESTION 18: Print Numbers from 1 to 100 Using For Loop")
+
+for i in range(1, 101):
+    print(i)
+
+
+# QUESTION 19: Print Numbers from 100 to 1 Using While Loop
+
+print("\nQUESTION 19: Print Numbers from 100 to 1 Using While Loop")
+
+i = 100
+
+while i >= 1:
+    print(i)
+    i -= 1
+
+
+# QUESTION 20: Print Even Numbers Between 1 and 50
+# Method 1: Using If Condition
+
+print("\nQUESTION 20: Print Even Numbers Between 1 and 50")
+print("Method 1: Using If Condition")
+
+for i in range(1, 51):
+    if i % 2 == 0:
+        print(i)
+
+
+# QUESTION 20: Alternative Method Using Range Step
+
+print("\nQUESTION 20: Print Even Numbers Between 1 and 50")
+print("Method 2: Using Range Step")
+
+for i in range(2, 51, 2):
+    print(i)
+
+
+# QUESTION 21: Multiplication Table
+
+print("\nQUESTION 21: Multiplication Table")
+
+number = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(f"{number} x {i} = {number * i}")
+
+
+# QUESTION 22: Sum of First N Natural Numbers
+
+print("\nQUESTION 22: Sum of First N Natural Numbers")
+
+n = int(input("Enter N: "))
+
+total = 0
+
+for i in range(1, n + 1):
+    total += i
+
+print("Sum:", total)
+
+
+# QUESTION 23: Break and Continue
+
+print("\nQUESTION 23: Break and Continue")
+
+for i in range(1, 21):
+    if i == 15:
+        break
+
+    if i % 3 == 0:
+        continue
+
+    print(i)
+
+
+# QUESTION 24: Employee Search Using Loop Else
+
+print("\nQUESTION 24: Employee Search Using Loop Else")
+
+employees = [101, 102, 103, 104, 105]
+
+search_id = int(input("Enter employee ID: "))
+
+for eid in employees:
+    if eid == search_id:
+        print("Employee found")
+        break
+else:
+    print("Employee not found")
+
+
+# QUESTION 25: Local and Global Variables
+
+print("\nQUESTION 25: Local and Global Variables")
+
+company = "ABC Technologies"
+
+def employee():
+    name = "Ravi"
+
+    print("Employee:", name)
+    print("Company:", company)
+
+
+def update_company():
+    global company
+    company = "XYZ Technologies"
+
+
+employee()
+update_company()
+
+print("Updated company:", company)
+
+
